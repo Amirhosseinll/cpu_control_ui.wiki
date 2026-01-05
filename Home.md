@@ -4,10 +4,10 @@ interface design in two different model
 
 # *1. Minimal*
 ## Light Mode
-<img width="1280" height="720" alt="Light mode" src="https://github.com/user-attachments/assets/f469eece-ec50-4dc6-bcbb-5617d1a7f6e2" />
+<img width="720" height="854" alt="Light mode" src="https://github.com/user-attachments/assets/f469eece-ec50-4dc6-bcbb-5617d1a7f6e2" />
 
 ## Dark Mode
-<img width="1280" height="720" alt="Dark mode" src="https://github.com/user-attachments/assets/b71b5190-ba83-4a38-b266-7321f223041d" />
+<img width="720" height="854" alt="Dark mode" src="https://github.com/user-attachments/assets/b71b5190-ba83-4a38-b266-7321f223041d" />
 
 ## Components
 
