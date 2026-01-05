@@ -1,6 +1,5 @@
 ## Welcome to the CPU Management Interface documents
-
-## interface design in two different model
+interface design in two different model
 
 # *1. Minimal*
 ## Light Mode
