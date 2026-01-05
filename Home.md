@@ -1,4 +1,4 @@
-## Welcome to the CPU Management Interface documents
+Welcome to the CPU Management Interface documents
 interface design in two different model
 
 # *1. Minimal*
