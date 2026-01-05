@@ -2,7 +2,7 @@ Welcome to the CPU Management Interface documents
 
 interface design in two different model
 
-* *1. Minimal*
+# *1. Minimal*
 * Light Mode
 <img width="720" height="1080" alt="Light mode" src="https://github.com/user-attachments/assets/f469eece-ec50-4dc6-bcbb-5617d1a7f6e2" />
 * Dark Mode
