@@ -1,5 +1,6 @@
 Welcome to the CPU Management Interface documents
-interface design in two different model
+
+interface design in two different model (Minimal/Glass Blur)
 
 # *1. Minimal*
 ## Light Mode
